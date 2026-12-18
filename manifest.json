@@ -1,0 +1,1571 @@
+{
+  "center_logo": "/sdcard/Download/diafa_basma2-20261215-0004.png",
+  "keep_original_size": true,
+  "mode": "color_fallback",
+  "groups": [
+    {
+      "group_index": 1,
+      "left": {
+        "file": "001_A_IMG-20261009-WA0009_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "002_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "003_B_IMG-20261009-WA0022_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 2,
+      "left": {
+        "file": "004_A_IMG-20261009-WA0024_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "005_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "006_B_IMG-20261216-WA0049_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 3,
+      "left": {
+        "file": "007_A_IMG-20261216-WA0041_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "008_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "009_B_IMG-20261216-WA0045_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 4,
+      "left": {
+        "file": "010_A_IMG-20261216-WA0034_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "011_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "012_B_IMG-20261216-WA0039_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 5,
+      "left": {
+        "file": "013_A_IMG-20261216-WA0030_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "014_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "015_B_IMG-20261216-WA0048_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 6,
+      "left": {
+        "file": "016_A_IMG-20261216-WA0038_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "017_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "018_B_IMG-20261216-WA0044_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 7,
+      "left": {
+        "file": "019_A_IMG-20261216-WA0040_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "020_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "021_B_IMG-20261216-WA0042_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 8,
+      "left": {
+        "file": "022_A_IMG-20261216-WA0028_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "023_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "024_B_IMG-20261216-WA0035_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 9,
+      "left": {
+        "file": "025_A_IMG-20261027-WA0003_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "026_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "027_B_IMG-20261216-WA0079_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 10,
+      "left": {
+        "file": "028_A_IMG-20261009-WA0023(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "029_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "030_B_IMG-20261009-WA0023_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 11,
+      "left": {
+        "file": "031_A_IMG-20261027-WA0042(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "032_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "033_B_IMG-20261216-WA0084_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 12,
+      "left": {
+        "file": "034_A_IMG-20261216-WA0068_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "035_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "036_B_IMG-20261216-WA0074_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 13,
+      "left": {
+        "file": "037_A_IMG-20261216-WA0027_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "038_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "039_B_IMG-20261216-WA0031_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 14,
+      "left": {
+        "file": "040_A_IMG-20261009-WA0015_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "041_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "042_B_IMG-20261216-WA0062_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 15,
+      "left": {
+        "file": "043_A_IMG-20261027-WA0001_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "044_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "045_B_IMG-20261216-WA0085_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 16,
+      "left": {
+        "file": "046_A_IMG-20261027-WA0041(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "047_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "048_B_IMG-20261216-WA0063_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 17,
+      "left": {
+        "file": "049_A_IMG-20261027-WA0058(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "050_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "051_B_IMG-20261216-WA0080_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 18,
+      "left": {
+        "file": "052_A_IMG-20261216-WA0059_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "053_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "054_B_IMG-20261216-WA0095_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 19,
+      "left": {
+        "file": "055_A_IMG-20261027-WA0044(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "056_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "057_B_IMG-20261216-WA0064_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 20,
+      "left": {
+        "file": "058_A_IMG-20261216-WA0055_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "059_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "060_B_IMG-20261216-WA0061_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 21,
+      "left": {
+        "file": "061_A_IMG-20261009-WA0010_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "062_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "063_B_IMG-20261216-WA0050_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 22,
+      "left": {
+        "file": "064_A_IMG-20261216-WA0054_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "065_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "066_B_IMG-20261216-WA0058_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 23,
+      "left": {
+        "file": "067_A_IMG-20261216-WA0057_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "068_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "069_B_IMG-20261216-WA0060_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 24,
+      "left": {
+        "file": "070_A_IMG-20261216-WA0066_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "071_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "072_B_IMG-20261216-WA0078_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 25,
+      "left": {
+        "file": "073_A_IMG-20261216-WA0036_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "074_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "075_B_IMG-20261216-WA0069_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 26,
+      "left": {
+        "file": "076_A_IMG-20261027-WA0055(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "077_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "078_B_IMG-20261216-WA0065_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 27,
+      "left": {
+        "file": "079_A_IMG-20261216-WA0026_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "080_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "081_B_IMG-20261216-WA0032_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 28,
+      "left": {
+        "file": "082_A_IMG-20261216-WA0029_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "083_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "084_B_IMG-20261216-WA0033_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 29,
+      "left": {
+        "file": "085_A_IMG-20261027-WA0038(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "086_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "087_B_IMG-20261027-WA0043(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 30,
+      "left": {
+        "file": "088_A_IMG-20261027-WA0051(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "089_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "090_B_IMG-20261216-WA0025_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 31,
+      "left": {
+        "file": "091_A_IMG-20261009-WA0018_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "092_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "093_B_IMG-20261027-WA0059_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 32,
+      "left": {
+        "file": "094_A_IMG-20261027-WA0049(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "095_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "096_B_IMG-20261027-WA0059(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 33,
+      "left": {
+        "file": "097_A_IMG-20261027-WA0048(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "098_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "099_B_IMG-20261027-WA0057(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 34,
+      "left": {
+        "file": "100_A_IMG-20261009-WA0011_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "101_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "102_B_IMG-20261216-WA0043_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 35,
+      "left": {
+        "file": "103_A_IMG-20261009-WA0021_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "104_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "105_B_IMG-20261216-WA0094_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 36,
+      "left": {
+        "file": "106_A_IMG-20261216-WA0051_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "107_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "108_B_IMG-20261216-WA0092_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 37,
+      "left": {
+        "file": "109_A_IMG-20261216-WA0075_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "110_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "111_B_IMG-20261216-WA0088_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 38,
+      "left": {
+        "file": "112_A_IMG-20261216-WA0070_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "113_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "114_B_IMG-20261216-WA0072_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 39,
+      "left": {
+        "file": "115_A_IMG-20261027-WA0053(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "116_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "117_B_IMG-20261216-WA0056_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 40,
+      "left": {
+        "file": "118_A_IMG-20261216-WA0046_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "119_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "120_B_IMG-20261216-WA0052_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 41,
+      "left": {
+        "file": "121_A_IMG-20261013-WA0028_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "122_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "123_B_IMG-20261216-WA0047_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 42,
+      "left": {
+        "file": "124_A_IMG-20261027-WA0056(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "125_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "126_B_IMG-20261216-WA0091_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 43,
+      "left": {
+        "file": "127_A_IMG-20261027-WA0052(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "128_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "129_B_IMG-20261027-WA0054(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 44,
+      "left": {
+        "file": "130_A_IMG-20261027-WA0046(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "131_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "132_B_IMG-20261027-WA0058_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 45,
+      "left": {
+        "file": "133_A_IMG-20261027-WA0045(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "134_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "135_B_IMG-20261027-WA0050(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 46,
+      "left": {
+        "file": "136_A_IMG-20261009-WA0013(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "137_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "138_B_IMG-20261216-WA0067_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 47,
+      "left": {
+        "file": "139_A_IMG-20261216-WA0024_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "140_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "141_B_IMG-20261216-WA0077_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 48,
+      "left": {
+        "file": "142_A_IMG-20261216-WA0071_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "143_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "144_B_IMG-20261216-WA0081_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 49,
+      "left": {
+        "file": "145_A_IMG-20261027-WA0036(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "146_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "147_B_IMG-20261216-WA0037_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 50,
+      "left": {
+        "file": "148_A_IMG-20261027-WA0000_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "149_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "150_B_IMG-20261027-WA0002_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 51,
+      "left": {
+        "file": "151_A_IMG-20261216-WA0073_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "152_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "153_B_IMG-20261216-WA0082_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 52,
+      "left": {
+        "file": "154_A_IMG-20261009-WA0017(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "155_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "156_B_IMG-20261009-WA0017_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 53,
+      "left": {
+        "file": "157_A_IMG-20261009-WA0016_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "158_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "159_B_IMG-20261009-WA0020_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 54,
+      "left": {
+        "file": "160_A_IMG-20261027-WA0040(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "161_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "162_B_IMG-20261027-WA0047(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 55,
+      "left": {
+        "file": "163_A_IMG-20261009-WA0012_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "164_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "165_B_IMG-20261009-WA0014_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 56,
+      "left": {
+        "file": "166_A_IMG-20261027-WA0035(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "167_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "168_B_IMG-20261027-WA0039(1)_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 57,
+      "left": {
+        "file": "169_A_IMG-20261216-WA0076_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "170_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "171_B_IMG-20261216-WA0087_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 58,
+      "left": {
+        "file": "172_A_IMG-20261216-WA0083_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "173_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "174_B_IMG-20261216-WA0090_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 59,
+      "left": {
+        "file": "175_A_IMG-20261216-WA0086_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "176_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "177_B_IMG-20261216-WA0093_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    },
+    {
+      "group_index": 60,
+      "left": {
+        "file": "178_A_IMG-20261009-WA0019_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "left_category": "color_only",
+      "center": {
+        "file": "179_CENTER_BASMA2.png",
+        "size": [
+          922,
+          1152
+        ]
+      },
+      "right": {
+        "file": "180_B_IMG-20261009-WA0025_hd.jpg",
+        "size": [
+          1080,
+          1350
+        ]
+      },
+      "right_category": "color_only"
+    }
+  ],
+  "leftover_images": [
+    "IMG-20261216-WA0089_hd.jpg"
+  ],
+  "classifications": {}
+}
